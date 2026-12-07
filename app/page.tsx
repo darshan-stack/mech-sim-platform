@@ -3,6 +3,7 @@ import { ModeToggle } from "@/components/mode-toggle"
 import Dashboard from "@/components/dashboard"
 import MechanismDesignSuite from "@/components/mechanism-design-suite"
 import VirtualLab from "@/components/virtual-lab"
+import Link from "next/link"
 
 export default function Home() {
   return (
@@ -10,7 +11,7 @@ export default function Home() {
       <header className="border-b">
         <div className="container flex h-16 items-center justify-between">
           <h1 className="text-2xl font-bold">MechSim</h1>
-          <ModeToggle />
+          <div className="flex items-center gap-3"><Link href="/physical-ai-studio" className="rounded-md bg-slate-900 px-3 py-2 text-sm font-medium text-white hover:bg-slate-700">Physical AI Studio</Link><ModeToggle /></div>
         </div>
       </header>
       <main className="container py-6">
